@@ -1,0 +1,175 @@
+body{
+    background-color: #E0E0E0;
+    font-family: sans-serif;
+    margin: 0;
+      padding: 0;
+      background-image: url('../images/IMG_20250108_134742_411.jpg');
+      background-size: cover;        /* بزرگ‌نمایی یا کوچک‌نمایی اتوماتیک */
+      background-position: center;   /* وسط تصویر در مرکز صفحه */
+      background-repeat: no-repeat;   /* جلوگیری از تکرار تصویر */
+      background-attachment: fixed;   /* ثابت ماندن تصویر موقع اسکرول */
+      
+}
+
+@font-face {
+    font-family: "shabnam";
+    src: url("../fonts/Shabnam-FD.woff2") format("woff2");
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    
+}
+.header{
+    width: 97%;
+    height: 200px;
+    background-color: rgb(30 179 91 / 1);
+    text-align: center;
+    padding: 60px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    margin: 20px;
+    box-shadow: 8px 12px 8px #EA80FC;
+}
+.text_header{
+    color: #424242;
+    font-size: 46px;
+    font-family: shabnam;
+}
+ .test_box{
+    background-color: #78909C;
+    width: 600px;
+    height: 300px;
+    position: absolute;
+    top: 380px;
+    right: 667px;
+    border: 8px solid #3498db;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    font-family: shabnam;
+    
+}
+.custom_input {
+    background-color: #78909C;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    padding: 0 15px;
+    outline: none; 
+    color: #1A237E;
+    width: 100%;
+    height: 20%;
+    text-align: right ;
+    
+    padding-top: 8px;
+}
+.custom_input::placeholder {
+    color: black; /* رنگ دلخواه */
+    opacity: 1;  /* برای اطمینان از نمایش کامل رنگ */
+}
+
+ .text_box{
+    position: absolute;
+    top: 290px;
+    right: 570px;
+    width: 800px;
+    height: 60px;
+    background-color: #BDBDBD;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    padding-top: 16px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    font-size: 20px;
+    box-shadow: 7px 10px 8px  #90A4AE;
+    font-family: shabnam;
+}
+
+
+
+
+.container {
+    width: 400px;
+    margin: 50px 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    position: absolute;
+}
+
+.help-btn {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 5px;
+    text-align: right;
+}
+
+.help-btn span {
+    float: left;
+    transition: transform 0.3s;
+}
+
+.help-content {
+    display: none;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+    background: white;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.show {
+    display: block;
+}
+
+/* چرخش فلش */
+.rotate {
+    transform: rotate(180deg);
+}
+
+
+#timer {
+    font-size: 70px;
+    /* font-family: shabnam; */
+    position: absolute;
+    top: 460px;
+    right: 70px;
+    color: #f9f9f9;
+  }
+  
+#resetBtn {
+    margin-top: 8px;
+    padding: 6px 12px;
+    font-size: 26px;
+    position: absolute;
+    top: 470px;
+    right: 420px;
+    font-family: shabnam;
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    -ms-border-radius: 7px;
+    -o-border-radius: 7px;
+    background-color: rgb(30 179 91 / 1);
+    color: white;
+}
+.test_box.error {
+    border-color: red !important;
+}

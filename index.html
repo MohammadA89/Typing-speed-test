@@ -1,0 +1,36 @@
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Typing Test Speed" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="./Styles/style.css">
+</head>
+<body>
+
+    <div class="header"><h1 class="text_header">تست سنجش سرعت تایپ</h1></div>
+    <div class="container">
+        <button class="help-btn" onclick="toggleHelp()">
+            راهنما
+            <span id="arrow">▼</span>
+        </button>
+        <div id="helpBox" class="help-content">
+            فرایند سرعت سنجش تایپ بدین گونه است که با شروع تایپ کاربر تایمر شروع به شمارش زمان میکند!!! وبا تایپ هر حرف توسط کاربر مطابقت متن کاربر با متن نمایش داده شده چک می شود.
+        </div>
+    </div>
+    <div class="test_box">
+        <input type="text" class="custom_input"  dir="ltr" placeholder="متن را اینجا تایپ کنید..." autofocus>
+    </div>
+    <div class="text_box">
+        <p class="text1">متن تستی:</p>
+        <p class="text2" dir="ltr">The Text to Test.</p>
+    </div>
+    <!-- نمایش تایمر -->
+    <div id="timer">00:00:00</div>
+
+<!-- دکمه ریست -->
+    <button id="resetBtn">ریست</button>
+
+    <script src="./Styles/script.js"></script>
+</body>
+</html>
