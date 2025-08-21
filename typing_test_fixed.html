@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>تست سرعت تایپ — V2.0</title>
+    <!-- کد های css -->
+    <link rel="stylesheet" href="./Styles/style.css">
+    <!-- فونت فارسی وزیر -->
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font/dist/font-face.css"
+      rel="stylesheet"
+    />
+
+  </head>
+  <body>
+    <header>
+      <h1 class="title">تست سرعت تایپ — نسخهٔ حرفه‌ای</h1>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <div class="target-text" id="targetText" aria-live="polite">
+          <!-- متن هدف به صورت داینامیک قرار می‌گیرد -->
+        </div>
+
+        <div class="test-area">
+          <div class="typing-box">
+            <textarea
+              id="inputText"
+              placeholder="متن را اینجا تایپ کنید..."
+              aria-label="محل تایپ"
+            ></textarea>
+          </div>
+
+          <div class="helper-row">
+            <div class="controls">
+              <select id="modeSelect" class="select" title="مدت یا حالت تست">
+                <option value="time">حالت زمان‌دار (60s)</option>
+                <option value="words">حالت تعداد کلمات (30 کلمه)</option>
+              </select>
+
+              <button id="newBtn" class="btn">متن جدید</button>
+              <button id="resetBtn" class="btn primary">شروع / ریست</button>
+            </div>
+
+            <div class="note">
+              برای شروع تایپ کنید — تایمر با اولین کلید شروع می‌شود
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side">
+        <div class="stat-card">
+          <div class="timer-display" id="timer">00:00</div>
+          <div class="result-row">
+            <div class="small-stat">
+              <h3>کلمه در دقیقه</h3>
+              <p id="wpm">0</p>
+            </div>
+            <div class="small-stat">
+              <h3>دقت</h3>
+              <p id="accuracy">0%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <h3 style="margin: 0 0 8px">آمار جزئی</h3>
+          <p style="margin: 0; font-size: 0.98rem">
+            کل کاراکترها: <strong id="chars">0</strong>
+          </p>
+          <p style="margin: 4px 0 0; font-size: 0.98rem">
+            اشتباهات: <strong id="errors">0</strong>
+          </p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./Styles/script.js"></script>
+  </body>
+</html>
